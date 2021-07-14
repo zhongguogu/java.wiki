@@ -14,7 +14,7 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -DBUILD_TES
 make -j8
 sudo make install
 ```
-**务必要注意一个事项，需要安装ant，否则bulid/bin目录下不会生成opencv-342.jar，build/lib 也不会生opencv_java342.dll文件**
+**务必要注意一个事项，需要安装ant和配置JAVA_HOME，否则bulid/bin目录下不会生成opencv-342.jar，build/lib 也不会生opencv_java342.dll文件**
 
 ### 如何和springboot调用 
 windows平台 假设dll文件路径D:\\opencv\\lib\\opencv_java342.dll，可以把D:\\opencv\\lib\\添加到环境变量PATH中，也可以启动时增加VM参数 
