@@ -66,3 +66,8 @@ Caused by: java.lang.UnsatisfiedLinkError: no opencv_java3410 in java.library.pa
             </plugin>
 ```
 
+### 参考
+```
+ https://segmentfault.com/a/1190000023556069 
+https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html
+```
